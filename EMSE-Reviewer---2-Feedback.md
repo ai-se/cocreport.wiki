@@ -15,5 +15,5 @@ where `Actual` is the true value of effort, `Predicted` is the computed value of
 Based on the results, we can see that on changing the error measure the order of the methods changes slightly but the conclusion still remains the same that
 - Section 4.1 - Local Calibration(COCONUT) is still the most preferred method over both naive COCOMO2 and simple linear regression using just lines of code as the predictor.
 - Section 4.2 - Cocomo and Coconut still outperforms standard methods like CART and k-Nearest Neighbors
-- Section 4.3 - Reducing columns by half and rows to 8 gives almost similar results to Cocunut with a lesser accuracy sane as that suggested when MRE was used.
+- Section 4.3 - Reducing columns by half and rows to 8 gives almost similar results to Cocunut with a lesser accuracy same as that suggested when MRE was used.
 - Section 4.4 - Parametric Estimation method being recommended is not effected by noise upto 50% in KLOC.
